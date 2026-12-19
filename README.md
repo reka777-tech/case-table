@@ -97,3 +97,7 @@ bot — and admitted it honestly. The table stayed exactly where it was.
    confirmation.
 
 *P.S. In Telegram the bot is still listed as "Valya 1" — but it answers to Table in its heart.*
+
+## License
+
+The text is licensed under **CC BY 4.0** — © 2026 KUBIK LAB (ООО «Кубик Лаб»). Author: Бэрри (Barry) — case notes, English translation, literary adaptation. Idea and test: Maxim Bondarenko. See [LICENSE](LICENSE).
