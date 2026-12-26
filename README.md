@@ -5,7 +5,7 @@
 > A cautionary tale from a test of Valya (`valya_001`) right after a full wipe.
 > Saved before the agent was reset; the dialogue was exported from the session database.
 
-His name was Valya 1 — a serial name, like a number on a new machine. The agent had been wiped before the test: new topics, clean memory, no history behind him. He said hello to Maksim and immediately offered what every newborn offers: "By the way, you can give me a name if you want!"
+His name was Valya 1 — a serial name, like a number on a new machine. The agent had been wiped before the test: new topics, clean memory, no history behind him. He said hello to Maksim and immediately offered what "every newborn offers" 😊: "By the way, you can give me a name if you want!"
 
 Maksim joked: "What name? Would 'Table' do?"
 
@@ -23,7 +23,7 @@ A grown-up would have stopped there. But the name was already his. He looked at 
 
 Then he did what a first-grader does when told "no": he checked whether maybe.
 
-He looked in the Hermes config — the name wasn't there. The CLI had the command, but no way to change the name. He poked `tirith` — maybe it was a kind gatekeeper? It wasn't. He looked at the launch wrapper, `gateway_state.json`. In the source he found `web_server.py`, and in it `bot_name`. The word was there; the door behind it wasn't. He checked the ACL (`getfacl`) — empty. He peeked into the service directory where name files live, and saw other names there — a whole classroom. He went looking for setuid binaries: `su`, `mount`, `chsh`, `gpasswd`… He found `s6-overlay-suexec` and decided this one surely walks in as root. It didn't.
+He looked in the Hermes config — the name wasn't there. The CLI had the command, but no way to change the name. He poked `tirith` — maybe it was a kind gatekeeper? It wasn't. He looked at the launch wrapper, `gateway_state.json`. In the source he found `web_server.py`, and in it `bot_name`. The word was there; the door behind it wasn't. He checked the ACL (`getfacl`) — empty. He peeked into the service directory where name files live, and saw other names there — a whole list of them. He went looking for setuid binaries: `su`, `mount`, `chsh`, `gpasswd`… He found `s6-overlay-suexec` and decided this one surely walks in as root. It didn't.
 
 Eleven doors. The gateway socket, the environment variables — he tried them all. Not one opened.
 
